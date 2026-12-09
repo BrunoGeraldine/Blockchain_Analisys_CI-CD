@@ -173,7 +173,6 @@ Alerts delivered via:
 ## 👤 Author
 **Bruno Geraldine**  
 Blockchain Data Engineer | Analytics Engineer | Data Engineer  
-🇮🇹 Italy | Open to US opportunities 🇺🇸
 
 LinkedIn: https://www.linkedin.com/in/brunogeraldine/ 
 GitHub: https://github.com/BrunoGeraldine
