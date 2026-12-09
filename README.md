@@ -177,20 +177,3 @@ Blockchain Data Engineer | Analytics Engineer | Data Engineer
 
 LinkedIn: https://www.linkedin.com/in/brunogeraldine/ 
 GitHub: https://github.com/BrunoGeraldine
-
-
-
-📌 Próximo passo lógico (ordem recomendada)
-
-1️⃣ Criar workflow n8n de ingestão (Etherscan)
-docker : 
-docker compose down (torn-off)
-docker compose pull (deploy)
-docker compose up -d (torn-on)
-http://localhost:5678
-
-
-2️⃣ Criar notebook Databricks Bronze → Silver
-3️⃣ Integrar risk_rules.py no Gold layer
-4️⃣ Criar alerta automático no n8n
-5️⃣ Adicionar GitHub Actions (tests + lint)
